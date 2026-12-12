@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fasterUI</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img class="logo-vector" src="img/Logo.svg" alt="logo" width="170px" height="37.29px">
+        </div>
+        <!-- Кнопка-бургер для мобильных -->
+        <button class="burger-menu" type="button" aria-label="Открыть меню">
+            <img src="img/burger.svg" alt="">
+        </button>
+        <nav class="menu">
+            <ul class="menu-list">
+                <li class="menu-list-item"><a class="menu-link link active" href="#home">Home</a></li>
+                <li class="menu-list-item"><a class="menu-link link" href="#about">About</a></li>
+                <li class="menu-list-item"><a class="menu-link link" href="#how-it-works">How it Works</a></li>
+                <li class="menu-list-item has-dropdown">
+                    <a class="menu-link link" href="#services">Services</a>
+                    <!-- Выпадающее подменю -->
+                    <ul class="dropdown-menu">
+                        <li><a href="#" class="dropdown-link">Web Design</a></li>
+                        <li><a href="#" class="dropdown-link">UI/UX Design</a></li>
+                        <li><a href="#" class="dropdown-link">Development</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <button class="menu-button-mobile btn btn-primary" type="button" id="open-modal-mobile">Sign in</button>
+        </nav>
+        <button class="menu-button btn btn-primary" type="button" id="open-modal">Sign in</button>
+    </header>
+
+    <main class="content">
+        <section class="banner" id="home">
+            <div class="slogan">
+                <h1>Awesome UI Dark<br>Template for<br>Webflow Agency</h1>
+            </div>
+            <button class="banner-button btn btn-dark" type="button" id="open-modal-banner">Get in Touch</button>
+        </section>
+
+        <section class="tasks" id="about">
+            <div class="name1">
+                <h2>What We do</h2>
+            </div>
+            <div class="tasks-items">
+                <button class="task-item btn" type="button" aria-pressed="false" data-value="tab-1">
+                    <img class="task-icon" src="img/Vector.svg" alt="sign of sun">
+                    <h3>Web Design</h3>
+                    <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+                </button>
+                <button class="task-item btn" type="button" aria-pressed="false" data-value="tab-2">
+                    <img class="task-icon" src="img/star.svg" alt="sign of star">
+                    <h3>UI/UX Design</h3>
+                    <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+                </button>
+                <button class="task-item btn" type="button" aria-pressed="false" data-value="tab-3">
+                    <img class="task-icon" src="img/comp.svg" alt="sign of computer">
+                    <h3>Responsive Design</h3>
+                    <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+                </button>
+                <button class="task-item btn" type="button" aria-pressed="false" data-value="tab-4">
+                    <div>
+                        <img class="task-icon" src="img/bag.svg" alt="sign of bag">
+                        <h3>E-commerce Solutions:</h3>
+                        <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+                    </div>
+                    <img class="e-c-picture" src="img/men.jpg" alt="two men are talking">
+                </button>
+                <button class="task-item btn" type="button" aria-pressed="false" data-value="tab-5">
+                    <div><img class="task-icon" src="img/webflow.svg" alt="webflow logo">
+                        <h3>Webflow</h3>
+                        <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+                    </div>
+                    <img class="webflow-picture" src="img/W.svg" alt="webflow logo">
+                </button>
+                <button class="task-item btn" type="button" aria-pressed="false" data-value="tab-6">
+                    <img class="task-icon" src="img/culc.svg" alt="sign of culc">
+                    <h3>Custom Development</h3>
+                    <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+                </button>
+            </div>
+
+            <div class="tasks-detail">
+                <div class="detail-content" id="tab-1">
+                    <p>Here is the detailed text about Web Design...</p>
+                </div>
+                <div class="detail-content" id="tab-2">
+                    <p>Here is the detailed text about UI/UX Design...</p>
+                </div>
+                <div class="detail-content" id="tab-3">
+                    <p>Here is the detailed text about Responsive Design...</p>
+                </div>
+                <div class="detail-content" id="tab-4">
+                    <p>Here is the detailed text about E-commerce...</p>
+                </div>
+                <div class="detail-content" id="tab-5">
+                    <p>Here is the detailed text about Webflow...</p>
+                </div>
+                <div class="detail-content" id="tab-6">
+                    <p>Here is the detailed text about Custom Development...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="examples" id="how-it-works">
+            <div class="name2">
+                <button class="arrow-button btn btn-circle" type="button" id="slider-prev">
+                    <img src="img/arrow_left.svg" alt="arrow to the left">
+                </button>
+                <h4>Check our Work</h4>
+                <button class="arrow-button btn btn-circle" type="button" id="slider-next">
+                    <img src="img/arrow_right.svg" alt="arrow to the right">
+                </button>
+            </div>
+            <p class="examples-p">Take a look at some of our recent projects to see how we've helped businesses like yours succeed online.</p>
+            <div class="examples-galery" id="gallery-track">
+                <div class="galery-slide">
+                    <img src="img/land1.jpg" width="735" height="551" alt="example 1 of website">
+                </div>
+                <div class="galery-slide">
+                    <img src="img/example2.svg" alt="example 2 of website">
+                </div>
+                <div class="galery-slide">
+                    <img src="img/land2.jpg" alt="example 3 of website" width="735" height="551">
+                </div>
+            </div>
+            <div class="score">
+                <img class="group" src="img/group.jpg" alt="people">
+                <div class="score-results">
+                    <p class="score-results-p">5.0 Based on 145 Reviews</p>
+                    <img src="img/score_stars.jpg" alt="5 stars">
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing" id="services">
+            <div class="pricing-left">
+                <div class="name3">
+                    <h5>Pricing</h5>
+                    <p>Take a look at some of our recent projects to see how we've helped businesses like yours succeed online.</p>
+                </div>
+                <div class="pricing-button-block">
+                    <h6>Let's Schedule a Meeting</h6>
+                    <button class="pricing-button btn btn-primary" type="button">Schedule Meeting</button>
+                </div>
+            </div>
+            <div class="pricing-right">
+                <div class="name3_1">
+                    <h7>Unlimited Services</h7>
+                    <p>Take a look at some of our recent projects to see how we've helped businesses like yours succeed online.</p>
+                </div>
+                <div class="pricing-list">
+                    <div class="pricing-list-item"><img src="img/check.svg" alt="check mark"><p>Unlimited requests</p></div>
+                    <div class="pricing-list-item"><img src="img/check.svg" alt="check mark"><p>Unlimited requests</p></div>
+                    <div class="pricing-list-item"><img src="img/check.svg" alt="check mark"><p>Unlimited requests</p></div>
+                    <div class="pricing-list-item"><img src="img/check.svg" alt="check mark"><p>Unlimited requests</p></div>
+                    <div class="pricing-list-item"><img src="img/check.svg" alt="check mark"><p>Unlimited requests</p></div>
+                    <div class="pricing-list-item"><img src="img/check.svg" alt="check mark"><p>Unlimited requests</p></div>
+                </div>
+                <div class="price">
+                    <div class="price-item">
+                        <h8>$3,250</h8>
+                        <p>/mo</p>
+                    </div>
+                    <button class="price-button">
+                        <img src="img/arrow_right.svg" alt="arrow to the right">
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="question" id="faq">
+            <div class="name4">
+                Frequently <br>Asked <br> Questions
+                <img src="img/some2.svg" alt="blue big spiral">
+            </div>
+            <div class="questions">
+                <div class="question-item">
+                    <button class="question-name" type="button" aria-expanded="false">
+                        <h9> How can I contact Inkyy Team?</h9>
+                        <span class="icon-box">
+                            <img src="img/Plus.svg" alt="plus" class="plus-icon">
+                            <img src="img/minus.svg" alt="minus" class="minus-icon">
+                        </span>
+                    </button>
+                    <p class="answer" hidden>You can reach us through our contact form on our website or by emailing us at <a href="#">hello@inkyy.com</a> We typically respond within 24 hours.</p>
+                </div>
+                <div class="question-item">
+                    <button class="question-name" type="button" aria-expanded="false">
+                        <h9> What services do you offer?</h9>
+                        <span class="icon-box">
+                            <img src="img/Plus.svg" alt="plus" class="plus-icon">
+                            <img src="img/minus.svg" alt="minus" class="minus-icon">
+                        </span>
+                    </button>
+                    <p class="answer" hidden>We offer web design, branding, UI/UX design, and website development.</p>
+                </div>
+                <div class="question-item">
+                    <button class="question-name" type="button" aria-expanded="false">
+                        <h9> Do you provide website maintenance services?</h9>
+                        <span class="icon-box">
+                            <img src="img/Plus.svg" alt="plus" class="plus-icon">
+                            <img src="img/minus.svg" alt="minus" class="minus-icon">
+                        </span>
+                    </button>
+                    <p class="answer" hidden>Yes! We provide regular updates, technical support, and website maintenance.</p>
+                </div>
+                <div class="question-item">
+                    <button class="question-name" type="button" aria-expanded="false">
+                        <h9>  How long does it take to design and develop a website?</h9>
+                        <span class="icon-box">
+                            <img src="img/Plus.svg" alt="plus" class="plus-icon">
+                            <img src="img/minus.svg" alt="minus" class="minus-icon">
+                        </span>
+                    </button>
+                    <p class="answer" hidden>Most projects take 2–6 weeks, depending on their complexity.</p>
+                </div>
+                <div class="question-item">
+                    <button class="question-name" type="button" aria-expanded="false">
+                        <h9> Do you require a deposit for projects?</h9>
+                        <span class="icon-box">
+                            <img src="img/Plus.svg" alt="plus" class="plus-icon">
+                            <img src="img/minus.svg" alt="minus" class="minus-icon">
+                        </span>
+                    </button>
+                    <p class="answer" hidden>Yes, we require a 50% deposit before starting the project.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bottom">
+            <img src="img/blue_star.svg" alt="blue star" class="star">
+            <img src="img/blue-spiral.svg" alt="blue spiral" class="spiral">
+            <img src="img/fon2.svg" alt="gradient" class="fon_2">
+            <img src="img/fon2.svg" alt="gradient" class="fon_2_2">
+
+            <section class="box">
+                <h10>Let's Get in Touch</h10>
+                <form class="form">
+                    <div class="form-item">
+                        <p>name</p>
+                        <input name="name" placeholder="full name" autocomplete="name">
+                        <p>email</p>
+                        <input name="email" type="email" placeholder="example@email.com" autocomplete="email">
+                        <p>message</p>
+                        <textarea class="message" name="message" placeholder="write your message...."></textarea>
+                    </div>
+                    <button class="form-button btn btn-primary" type="submit">Get in Touch</button>
+                    <p class="form-message" data-form-message aria-live="polite"></p>
+                </form>
+            </section>
+
+            <section class="footer">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <img src="img/Logo.svg" alt="logo">
+                    </div>
+                    <div class="footer-info">
+                        <p>Ready to elevate your online presence? <br>Contact us today to discuss your project and <br> discover how we can bring your vision to life.</p>
+                        <div class="madeby">
+                            <img src="img/heart.svg" alt="heart icon">
+                            <p>Made with love powered by inkyy.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-right">
+                    <nav class="footer-menu">
+                        <ul class="footer-menu-list">
+                            <li class="footer-menu-list-item"><a class="footer-menu-link link" href="#home">Home</a></li>
+                            <li class="footer-menu-list-item"><a class="footer-menu-link link" href="#about">About</a></li>
+                            <li class="footer-menu-list-item"><a class="footer-menu-link link" href="#how-it-works">How it Works</a></li>
+                            <li class="footer-menu-list-item"><a class="footer-menu-link link" href="#services">Services</a></li>
+                        </ul>
+                    </nav>
+                    <div class="footer-icons">
+                        <a href="#"><img src="img/inst.svg" alt="instagram"></a>
+                        <a href="#"><img src="img/in.svg" alt="in"></a>
+                        <a href="#"><img src="img/tt.svg" alt="tiktok"></a>
+                        <a href="#"><img src="img/site.svg" alt="site"></a>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- Модальное окно -->
+    <div class="modal-overlay" id="signup-modal">
+        <div class="modal-window">
+            <button class="modal-close" type="button" aria-label="Close" id="close-modal">
+                <img src="img/close.svg" alt="Close">
+            </button>
+            <form class="modal-form">
+                <input type="text" placeholder="Name" class="modal-input" required>
+                <input type="email" placeholder="Email" class="modal-input" required>
+                <button type="submit" class="modal-submit btn btn-dark">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Cookie-->
+    <div class="cookie-banner" id="cookie-banner">
+        <p>We use cookies to improve your experience on our site.</p>
+        <button type="button" id="accept-cookies" class="cookie-button btn btn-dark">Accept</button>
+    </div>
+</body>
+</html>
